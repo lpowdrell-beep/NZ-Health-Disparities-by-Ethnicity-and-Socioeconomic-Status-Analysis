@@ -11,11 +11,11 @@ In terms of data cleaning, I didn't really do anything to the data as it was a m
 
 ## Visualisations
 
-### 1. 
+### 1. Socioeconomic Deprivation Trends (2011–2024)
 
 <img width="1400" height="865" alt="DeprivationOverTime" src="https://github.com/user-attachments/assets/dd48eed1-2860-4121-896b-b3a12eb4cc59" />
 
-### 2. 
+### 2. Ethnic Health Disparities (2024)
 
 <img width="1400" height="865" alt="DisparitiesByEthnicity" src="https://github.com/user-attachments/assets/499600ef-19e8-4a3f-88ef-4e579f03c1a1" />
 
@@ -24,15 +24,27 @@ In terms of data cleaning, I didn't really do anything to the data as it was a m
 *For these visualisations keep in mind that it was not possible for me to graph them together with the NZ Health survey data.*
 I chose 6 indicators to analyse based on what I believed would be the most informative for my questions around health disparities between different ethnicities and economic groups.
 
-### 1. 
-From 2011-2024 not once across these 6 indicators did Quintile 5 (the most economically deprived neighbourhoods) rank above Quintile 1 (the least economically deprived neighbourhoods) showing how economic status (either directly or indirectly) plays a massive role in overall health and addiction rates, with no indicator having convergence over the 13-year period. 
-From the first two graphs we can see some substance substitution taking place with smoking for vaping. Both quintiles show steady long term declines for daily smoking with Q5 dropping sharply from 26.0% in 2011 to 12.9% by 2024, while Q1 declines from 8.8% to 2.4% over the same period. The absolute percentage point gap between the two went from 17.2 points in 2011 to a peak of 23.4 points in 2013 and then down to 10.5 points in 2024 showing high variation in addiction rates that has almost halved overtime, while both Quintiles decreased. For daily vaping both Quintiles began with very low rates in 2015 (when vaping was first introduced) but then increased disproportionately for Q5, climbing to 21.1% by 2024 compared to 7.2% for Q1 (a 13.9 point gap or 2.93x higher). This massive increase in daily vaping largely offset the decline in daily smoking among economically deprived communities. 
-For mental health (the rate of psychological distress at high or very high) both froups experienced an upward trend from 2011 to 2024. Q5 was markedly higher though rising from 7.6% to 21.4% while Q1 rose from 2.1% to 10.0%. The rate of Self-rated health being poor remained relatively stable over time ranging between 2.8% and 5.3% for Q5, now sitting at 4.0% in 2024, and Q1 ranging between 0.4% (2024) and 1.9% (2022). 
-Hazardous drinking patterns were only measured from 2016 onward with Q5 peaking at 24.8% (2020) and Q1 at 19.6% (2019), and then dropping past 2020 to 18.9% (Q5) and 15.5% (Q1) in 2024. This turns out to be the smallest relative deprivation gap among the six indicators for 2024. This tells us rates of hazardous drinking aren't heavily related to economic deprivation. When looking at Cannabis use over the past 12 months both groups increased from 2011 to 2024 with Q5 going from 10.4% to 18.1% and Q1 from 4.0% to 12.6% which shows that disparities are highly apparent for illicit substances (or cannabis at the very least). 
+**Demographic Context (Methodology Report):** The NZ Health Survey covers an adult population (15 years and older) of roughly 4.34 million people (4,339,820):
 
-### 2. 
+- By Deprivation: Quintile 1 (least deprived) represents about 866,437 adults (19.96%), and Quintile 5 (most deprived) represents about 830,095 adults (19.13%).
+
+- By Ethnicity: European/Other makes up 3,090,472 adults (71.21%), Asian 782,750 (18.04%), Māori 658,445 (15.17%), and Pacific 291,500 (6.72%).
+
+### 1. Socioeconomic Deprivation Trends (2011–2024)
+From 2011-2024 not once across these 6 indicators did Quintile 5 (the most economically deprived neighbourhoods) rank above Quintile 1 (the least economically deprived neighbourhoods) showing how economic status (either directly or indirectly) plays a massive role in overall health and addiction rates, with no indicator having convergence over the 13-year period. 
+
+- **Daily Smoking and Vaping:** From the first two graphs we can see some substance substitution taking place with smoking for vaping. Both quintiles show steady long term declines for daily smoking with Q5 dropping sharply from 26.0% in 2011 to 12.9% by 2024, while Q1 declines from 8.8% to 2.4% over the same period. The absolute percentage point gap between the two went from 17.2 points in 2011 to a peak of 23.4 points in 2013 and then down to 10.5 points in 2024 showing high variation in addiction rates that has almost halved overtime, while both Quintiles decreased. For daily vaping both Quintiles began with very low rates in 2015 (when vaping was first introduced) but then increased disproportionately for Q5, climbing to 21.1% by 2024 compared to 7.2% for Q1 (a 13.9 point gap or 2.93x higher). This massive increase in daily vaping largely offset the decline in daily smoking among economically deprived communities. 
+
+- **Self-rated health and Psychological distress:** For mental health (the rate of psychological distress at high or very high) both froups experienced an upward trend from 2011 to 2024. Q5 was markedly higher though rising from 7.6% to 21.4% while Q1 rose from 2.1% to 10.0%. The rate of Self-rated health being poor remained relatively stable over time ranging between 2.8% and 5.3% for Q5, now sitting at 4.0% in 2024, and Q1 ranging between 0.4% (2024) and 1.9% (2022). 
+
+- **Hazardous Drinking and Cannabis use:** Hazardous drinking patterns were only measured from 2016 onward with Q5 peaking at 24.8% (2020) and Q1 at 19.6% (2019), and then dropping past 2020 to 18.9% (Q5) and 15.5% (Q1) in 2024. This turns out to be the smallest relative deprivation gap among the six indicators for 2024. This tells us rates of hazardous drinking aren't heavily related to economic deprivation. When looking at Cannabis use over the past 12 months both groups increased from 2011 to 2024 with Q5 going from 10.4% to 18.1% and Q1 from 4.0% to 12.6% which shows that disparities are highly apparent for illicit substances (or cannabis at the very least). 
+
+### 2. Ethnic Health Disparities (2024)
 My second visualisation is a dot plot showing the stratification of these same heath indicators across ethnic groups (for adults in 2024), with Māori and Pacific adults bearing significantly higher burdens on nearly every metric while Asian, and most of the time European, populations consistently recorded the lowest prevalence. 
-Key facts include: 
-**Daily smoking prevalence recorded relatively low spread however Māori smoking rate was recorded at 2.63x European/Other 3.33x Asian.** Pacific peoples were 2nd at 5 percentage points lower. Daily vaping had relatively high spread with high stratification across the ethnicities. **These prevalences showed that over 1 in 4 Māori adults and exactly 1 in 5 pacific adults vape daily.**
-Self-rated health being poor had the lowest variance and prevalence across all indicators by far potentially showing how no matter the prevalence of these other indicators of health people still won't admit when their health is struggling (however this is a weak link). **Māori (2.28x) and Pacific (1.83x) were however roughly double the rate of European/Other.** Psychological distress being high or very high were a different story with relatively high prevalence in all ethnicities compared to other indicators with the exception of Māori who are actually below Pacific peoples in this metric while still very close. **Nearly 1 in 4 Pacific and Maori adults report high or very high psychological distress.**
-For these last two indicators focussing on addiction it is the trend that Asian adults are significantly lower and Māori adults significantly higher than European/Other and Pacific adults (who relatively in the middle. Interestingly, for both of these addiction indicators European/Other adults show higher prevalences (although not by much) than Pacific adults. **For Hazardous drinking this showed very high divergence between Asian (4.4%) and Māori (27.0%) at 6.14x higher, while European/Other and Pacific cluster closely together (18.8% vs. 17.5%). The use of Cannabis by Māori in the past year was 29.3% which was 1.85x European/Other and 7.33x Asian.**
+
+- **Daily Smoking and Vaping:** **Daily smoking prevalence recorded relatively low spread however Māori smoking rate was recorded at 2.63x European/Other 3.33x Asian.** Pacific peoples were 2nd at 5 percentage points lower. Daily vaping had relatively high spread with high stratification across the ethnicities. **These prevalences showed that over 1 in 4 Māori adults and exactly 1 in 5 pacific adults vape daily.**
+
+- **Self-rated health and Psychological distress:** Self-rated health being poor had the lowest variance and prevalence across all indicators by far potentially showing how no matter the prevalence of these other indicators of health people still won't admit when their health is struggling (however this is a weak link). **Māori (2.28x) and Pacific (1.83x) were however roughly double the rate of European/Other.** Psychological distress being high or very high were a different story with relatively high prevalence in all ethnicities compared to other indicators with the exception of Māori who are actually below Pacific peoples in this metric while still very close. **Nearly 1 in 4 Pacific and Maori adults report high or very high psychological distress.**
+
+- **Hazardous Drinking and Cannabis use:** For these last two indicators focussing on addiction it is the trend that Asian adults are significantly lower and Māori adults significantly higher than European/Other and Pacific adults (who relatively in the middle. Interestingly, for both of these addiction indicators European/Other adults show higher prevalences (although not by much) than Pacific adults. **For Hazardous drinking this showed very high divergence between Asian (4.4%) and Māori (27.0%) at 6.14x higher, while European/Other and Pacific cluster closely together (18.8% vs. 17.5%). The use of Cannabis by Māori in the past year was 29.3% which was 1.85x European/Other and 7.33x Asian.**
+
